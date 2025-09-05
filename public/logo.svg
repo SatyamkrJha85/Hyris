@@ -1,0 +1,33 @@
+<svg width="120" height="40" viewBox="0 0 120 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle with gradient -->
+  <defs>
+    <linearGradient id="logoGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3B82F6;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8B5CF6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#1F2937;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#374151;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Logo icon - stylized H with growth arrow -->
+  <g transform="translate(0, 8)">
+    <!-- Main H shape -->
+    <rect x="2" y="2" width="3" height="20" fill="url(#logoGradient)" rx="1.5"/>
+    <rect x="2" y="11" width="16" height="3" fill="url(#logoGradient)" rx="1.5"/>
+    <rect x="15" y="2" width="3" height="20" fill="url(#logoGradient)" rx="1.5"/>
+    
+    <!-- Growth arrow -->
+    <path d="M22 6 L26 10 L24 10 L24 16 L20 16 L20 10 L18 10 Z" fill="url(#logoGradient)"/>
+    
+    <!-- Small accent dots -->
+    <circle cx="28" cy="8" r="1.5" fill="url(#logoGradient)" opacity="0.6"/>
+    <circle cx="30" cy="12" r="1" fill="url(#logoGradient)" opacity="0.4"/>
+    <circle cx="28" cy="16" r="1.5" fill="url(#logoGradient)" opacity="0.6"/>
+  </g>
+  
+  <!-- Company name -->
+  <text x="40" y="16" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="url(#textGradient)">HYRIS</text>
+  <text x="40" y="28" font-family="Arial, sans-serif" font-size="8" font-weight="500" fill="#6B7280">Strategic Growth Partners</text>
+</svg>

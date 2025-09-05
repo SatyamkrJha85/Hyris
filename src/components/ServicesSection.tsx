@@ -117,7 +117,7 @@ export default function ServicesSection() {
           transition={{ delay: 0.2 }}
           className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-16"
         >
-          {serviceStages.map((stage, index) => (
+          {serviceStages.map((stage) => (
             <motion.div
               key={stage.stage}
               whileHover={{ y: -5 }}

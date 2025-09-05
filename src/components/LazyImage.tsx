@@ -6,10 +6,9 @@ interface LazyImageProps {
   src: string
   alt: string
   className?: string
-  placeholder?: string
 }
 
-export default function LazyImage({ src, alt, className = '', placeholder }: LazyImageProps) {
+export default function LazyImage({ src, alt, className = '' }: LazyImageProps) {
   const [isLoaded, setIsLoaded] = useState(false)
   const [isInView, setIsInView] = useState(false)
   const imgRef = useRef<HTMLImageElement>(null)

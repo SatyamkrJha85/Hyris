@@ -260,7 +260,7 @@ export default function AIGiftSelector({ isOpen, onClose }: GiftSelectorProps) {
                   <div className="text-center">
                     <DollarSign className="w-16 h-16 text-purple-600 mx-auto mb-4" />
                     <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
-                      What's your budget range?
+                      What&apos;s your budget range?
                     </h3>
                     <p className="text-gray-600 dark:text-gray-300">
                       Select the budget range for your corporate gifts
@@ -298,7 +298,7 @@ export default function AIGiftSelector({ isOpen, onClose }: GiftSelectorProps) {
                   <div className="text-center">
                     <Calendar className="w-16 h-16 text-pink-600 mx-auto mb-4" />
                     <h3 className="text-2xl font-bold text-gray-900 dark:text-white mb-2">
-                      What's the occasion?
+                      What&apos;s the occasion?
                     </h3>
                     <p className="text-gray-600 dark:text-gray-300">
                       Choose the occasion for your corporate gifts

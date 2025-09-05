@@ -39,7 +39,7 @@ export default function TermsOfServicePage() {
               Disclaimer
             </h2>
             <p className="text-gray-600 dark:text-gray-300 mb-6">
-              The materials on our website are provided on an 'as is' basis. HYRIS makes no warranties, 
+              The materials on our website are provided on an &apos;as is&apos; basis. HYRIS makes no warranties, 
               expressed or implied, and hereby disclaims and negates all other warranties.
             </p>
             

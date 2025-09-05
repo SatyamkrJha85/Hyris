@@ -90,7 +90,7 @@ export default function AboutSection() {
 
         {/* Mission, Vision, Values */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-20">
-          {values.map((value, index) => (
+                      {values.map((value, index) => (
             <motion.div
               key={value.title}
               initial={{ opacity: 0, y: 30 }}
@@ -192,7 +192,7 @@ export default function AboutSection() {
               { title: 'Industry Expertise', desc: 'Deep domain knowledge' },
               { title: 'Custom Solutions', desc: 'Tailored to your needs' },
               { title: 'Ongoing Support', desc: 'Long-term partnerships' }
-            ].map((item, index) => (
+            ].map((item) => (
               <motion.div
                 key={item.title}
                 whileHover={{ scale: 1.05 }}

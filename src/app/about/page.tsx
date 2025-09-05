@@ -121,7 +121,7 @@ export default function AboutPage() {
       <section className="py-16">
         <div className="container mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {values.map((value, index) => (
+            {values.map((value) => (
               <div
                 key={value.title}
                 className="bg-white dark:bg-gray-800 rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow duration-300 text-center border border-gray-200 dark:border-gray-700"
@@ -156,7 +156,7 @@ export default function AboutPage() {
                 Our journey began when our founders, frustrated with traditional consulting approaches that focused on theory over practice, decided to create a different kind of consultancy—one that combines strategic rigor with practical execution.
               </p>
               <p className="text-gray-600 dark:text-gray-300 leading-relaxed text-sm sm:text-base">
-                Today, we're proud to have helped over 200 businesses transform their potential into measurable success, creating over $2 billion in value for our clients.
+                Today, we&apos;re proud to have helped over 200 businesses transform their potential into measurable success, creating over $2 billion in value for our clients.
               </p>
             </div>
             <div className="bg-white dark:bg-gray-900 rounded-xl p-6 shadow-lg border border-gray-200 dark:border-gray-700">
@@ -166,7 +166,7 @@ export default function AboutPage() {
                   From Startup to Scale
                 </h3>
                 <p className="text-gray-600 dark:text-gray-300 text-sm">
-                  We understand the challenges of growing a business because we've been there. Our experience spans from helping startups secure their first funding to guiding enterprises through digital transformation.
+                  We understand the challenges of growing a business because we&apos;ve been there. Our experience spans from helping startups secure their first funding to guiding enterprises through digital transformation.
                 </p>
               </div>
             </div>
@@ -339,7 +339,7 @@ export default function AboutPage() {
               Ready to Work With Us?
             </h2>
             <p className="text-blue-100 mb-8 max-w-2xl mx-auto">
-              Let's discuss how we can help your business unlock its full potential and achieve sustainable growth.
+              Let&apos;s discuss how we can help your business unlock its full potential and achieve sustainable growth.
             </p>
             <motion.button
               whileHover={{ scale: 1.05 }}

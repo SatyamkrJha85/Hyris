@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Play, ExternalLink, Calendar, Users, TrendingUp, Award, Filter, Search } from 'lucide-react'
+import { Play, ExternalLink, Calendar, Users, TrendingUp, Award, Filter } from 'lucide-react'
 import { useState } from 'react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
@@ -129,7 +129,7 @@ export default function PortfolioPage() {
               Showcase of successful projects and case studies that demonstrate our expertise
             </p>
             <p className="text-base sm:text-lg text-gray-500 dark:text-gray-400">
-              From startups to enterprises, we've helped businesses across industries achieve remarkable growth and success.
+              From startups to enterprises, we&apos;ve helped businesses across industries achieve remarkable growth and success.
             </p>
           </div>
         </div>
@@ -141,7 +141,7 @@ export default function PortfolioPage() {
           <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-xl p-6 text-white text-center">
             <h2 className="text-2xl sm:text-3xl font-bold mb-3">Watch Our Success Stories</h2>
             <p className="text-blue-100 mb-4 max-w-2xl mx-auto text-sm sm:text-base">
-              See how we've helped businesses transform their potential into measurable success through our strategic approach.
+              See how we&apos;ve helped businesses transform their potential into measurable success through our strategic approach.
             </p>
             <button
               className="bg-white text-blue-600 px-6 py-3 rounded-lg font-semibold shadow-lg hover:shadow-xl transition-shadow duration-300 flex items-center space-x-2 mx-auto text-sm sm:text-base"

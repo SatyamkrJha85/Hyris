@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Mail, Phone, MapPin, Clock, Send, MessageCircle, Calendar, Users, X } from 'lucide-react'
+import { Mail, Phone, MapPin, Send, Calendar, X } from 'lucide-react'
 
 // Custom WhatsApp Icon Component
 const WhatsAppIcon = ({ size = 24, className = "" }: { size?: number; className?: string }) => (
@@ -85,7 +85,7 @@ export default function ContactPage() {
 
       if (response.ok) {
         // Success - show success message
-        showNotification('success', 'Message sent successfully! Don\'t worry, we\'ll call you soon for a successful business partnership.')
+        showNotification('success', 'Message sent successfully! Don&apos;t worry, we&apos;ll call you soon for a successful business partnership.')
         
         // Reset form
         setFormData({
@@ -212,7 +212,7 @@ Best regards,
       color: 'from-green-500 to-green-600',
       onClick: () => {
         const phoneNumber = '918252786821'
-        const message = 'Hi! I\'m interested in HYRIS services. Can you help me?'
+        const message = 'Hi! I&apos;m interested in HYRIS services. Can you help me?'
         const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
         window.open(whatsappUrl, '_blank')
       }
@@ -242,10 +242,10 @@ Best regards,
               Get in Touch
             </h1>
             <p className="text-lg sm:text-xl text-gray-600 dark:text-gray-300 mb-6">
-              Ready to accelerate your growth? Let's discuss how we can help your business reach its full potential.
+              Ready to accelerate your growth? Let&apos;s discuss how we can help your business reach its full potential.
             </p>
             <p className="text-base sm:text-lg text-gray-500 dark:text-gray-400">
-              Our initial consultation is always free, and we'll get back to you within 24 hours.
+              Our initial consultation is always free, and we&apos;ll get back to you within 24 hours.
             </p>
           </div>
         </div>
@@ -264,7 +264,7 @@ Best regards,
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-            {contactMethods.map((method, index) => (
+            {contactMethods.map((method) => (
               <div
                 key={method.title}
                 className="bg-white dark:bg-gray-800 rounded-xl p-4 shadow-lg hover:shadow-xl transition-shadow duration-300 text-center border border-gray-200 dark:border-gray-700"
@@ -556,7 +556,7 @@ Best regards,
                   whileTap={{ scale: 0.95 }}
                   onClick={() => {
                     const phoneNumber = '918252786821'
-                    const message = 'Hi! I\'m interested in HYRIS services. Can you help me?'
+                    const message = 'Hi! I&apos;m interested in HYRIS services. Can you help me?'
                     const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
                     window.open(whatsappUrl, '_blank')
                   }}

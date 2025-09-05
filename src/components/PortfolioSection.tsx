@@ -77,7 +77,7 @@ export default function PortfolioSection() {
           <div className="bg-gradient-to-r from-blue-600 to-purple-600 rounded-2xl p-8 text-white text-center">
             <h3 className="text-2xl font-bold mb-4">Watch Our Success Stories</h3>
             <p className="text-blue-100 mb-6 max-w-2xl mx-auto">
-              See how we've helped businesses transform their potential into measurable success through our strategic approach.
+              See how we&apos;ve helped businesses transform their potential into measurable success through our strategic approach.
             </p>
             <motion.button
               whileHover={{ scale: 1.05 }}

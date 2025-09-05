@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Megaphone, ArrowRight, CheckCircle, Star, Users, Target, Zap, Award, Clock, Globe, Shield } from 'lucide-react'
+import { Megaphone, ArrowRight, CheckCircle, Star, Users, Target, Award, Globe, Shield } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 
@@ -151,7 +151,7 @@ export default function PublicRelationsPage() {
                 whileTap={{ scale: 0.95 }}
                 onClick={() => {
                   const phoneNumber = '918252786821'
-                  const message = 'Hi! I\'m interested in your Public Relations services. Can you provide more details?'
+                  const message = 'Hi! I&apos;m interested in your Public Relations services. Can you provide more details?'
                   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
                   window.open(whatsappUrl, '_blank')
                 }}
@@ -323,7 +323,7 @@ export default function PublicRelationsPage() {
               Ready to Build Your Brand Reputation?
             </h2>
             <p className="text-xl text-purple-100 mb-8 max-w-3xl mx-auto">
-              Let's discuss how we can help you establish thought leadership and build meaningful media relationships.
+              Let&apos;s discuss how we can help you establish thought leadership and build meaningful media relationships.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <motion.button
@@ -331,7 +331,7 @@ export default function PublicRelationsPage() {
                 whileTap={{ scale: 0.95 }}
                 onClick={() => {
                   const phoneNumber = '918252786821'
-                  const message = 'Hi! I\'m interested in your Public Relations services. Can you provide more details and pricing?'
+                  const message = 'Hi! I&apos;m interested in your Public Relations services. Can you provide more details and pricing?'
                   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
                   window.open(whatsappUrl, '_blank')
                 }}

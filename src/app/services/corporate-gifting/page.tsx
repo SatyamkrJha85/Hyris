@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Gift, ArrowRight, CheckCircle, Star, Users, Target, Zap, Award, Clock, Globe, Heart } from 'lucide-react'
+import { Gift, ArrowRight, CheckCircle, Star, Users, Target, Zap, Award, Globe, Heart } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 
@@ -16,7 +16,7 @@ export default function CorporateGiftingPage() {
     {
       icon: Star,
       title: 'Luxury Corporate Collections',
-      description: 'Premium gift collections that reflect your brand\'s sophistication and attention to detail.',
+      description: 'Premium gift collections that reflect your brand&apos;s sophistication and attention to detail.',
       benefits: ['Premium quality', 'Brand prestige', 'Memorable impact']
     },
     {
@@ -28,7 +28,7 @@ export default function CorporateGiftingPage() {
     {
       icon: Zap,
       title: 'AI-Powered Gift Matching',
-      description: 'Advanced AI technology to match the perfect gift with each recipient\'s preferences.',
+      description: 'Advanced AI technology to match the perfect gift with each recipient&apos;s preferences.',
       benefits: ['Smart matching', 'Personalization', 'Higher satisfaction']
     },
     {
@@ -151,7 +151,7 @@ export default function CorporateGiftingPage() {
                 whileTap={{ scale: 0.95 }}
                 onClick={() => {
                   const phoneNumber = '918252786821'
-                  const message = 'Hi! I\'m interested in your Corporate Gifting services. Can you provide more details?'
+                  const message = 'Hi! I&apos;m interested in your Corporate Gifting services. Can you provide more details?'
                   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
                   window.open(whatsappUrl, '_blank')
                 }}
@@ -323,7 +323,7 @@ export default function CorporateGiftingPage() {
               Ready to Strengthen Your Relationships?
             </h2>
             <p className="text-xl text-green-100 mb-8 max-w-3xl mx-auto">
-              Let's discuss how we can help you create memorable gift experiences that build lasting relationships.
+              Let&apos;s discuss how we can help you create memorable gift experiences that build lasting relationships.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <motion.button
@@ -331,7 +331,7 @@ export default function CorporateGiftingPage() {
                 whileTap={{ scale: 0.95 }}
                 onClick={() => {
                   const phoneNumber = '918252786821'
-                  const message = 'Hi! I\'m interested in your Corporate Gifting services. Can you provide more details and pricing?'
+                  const message = 'Hi! I&apos;m interested in your Corporate Gifting services. Can you provide more details and pricing?'
                   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
                   window.open(whatsappUrl, '_blank')
                 }}

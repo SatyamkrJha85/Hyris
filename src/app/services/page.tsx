@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Calendar, Megaphone, Gift, TrendingUp, ArrowRight, CheckCircle, Star, Users, Target, Zap } from 'lucide-react'
+import { Calendar, Megaphone, Gift, TrendingUp, ArrowRight, Star, Users, Zap } from 'lucide-react'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 
@@ -150,7 +150,7 @@ export default function ServicesPage() {
                   </p>
 
                   <ul className="space-y-3 mb-8">
-                    {service.features.map((feature, featureIndex) => (
+                    {service.features.map((feature) => (
                       <li
                         key={feature}
                         className="flex items-center space-x-3"
@@ -282,7 +282,7 @@ export default function ServicesPage() {
               Ready to Get Started?
             </h2>
             <p className="text-blue-100 mb-8 max-w-2xl mx-auto">
-              Let's discuss how our services can help your business achieve its goals and drive sustainable growth.
+              Let&apos;s discuss how our services can help your business achieve its goals and drive sustainable growth.
             </p>
             <motion.button
               whileHover={{ scale: 1.05 }}

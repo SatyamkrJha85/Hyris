@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Mail, Phone, MapPin, Send, MessageCircle, Calendar, X } from 'lucide-react'
+import { Mail, Phone, MapPin, Send, Calendar, X } from 'lucide-react'
 
 // Custom WhatsApp Icon Component
 const WhatsAppIcon = ({ size = 24, className = "" }: { size?: number; className?: string }) => (
@@ -83,7 +83,7 @@ export default function ContactSection() {
 
       if (response.ok) {
         // Success - show success message
-        showNotification('success', 'Message sent successfully! Don\'t worry, we\'ll call you soon for a successful business partnership.')
+        showNotification('success', 'Message sent successfully! Don&apos;t worry, we&apos;ll call you soon for a successful business partnership.')
         
         // Reset form
         setFormData({
@@ -170,7 +170,7 @@ Please confirm the appointment.`
             Get in Touch
           </h2>
           <p className="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">
-            Have questions about our services or ready to start a project? Fill out the form and we'll get back to you within 24 hours.
+            Have questions about our services or ready to start a project? Fill out the form and we&apos;ll get back to you within 24 hours.
           </p>
         </motion.div>
 
@@ -408,7 +408,7 @@ Please confirm the appointment.`
                 onClick={() => {
                   // Open WhatsApp chat
                   const phoneNumber = '918252786821'
-                  const message = 'Hi! I\'m interested in HYRIS services. Can you help me?'
+                  const message = 'Hi! I&apos;m interested in HYRIS services. Can you help me?'
                   const whatsappUrl = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`
                   window.open(whatsappUrl, '_blank')
                 }}

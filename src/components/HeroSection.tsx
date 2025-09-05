@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { ArrowRight, Play, CheckCircle, Star, Users, TrendingUp, Zap, Target, Award } from 'lucide-react'
+import { ArrowRight, Play, CheckCircle, Star, Users, TrendingUp } from 'lucide-react'
 
 export default function HeroSection() {
   const getGreeting = () => {
@@ -71,7 +71,7 @@ export default function HeroSection() {
               transition={{ delay: 0.4 }}
               className="text-lg sm:text-xl text-gray-600 dark:text-gray-300 mb-8 leading-relaxed max-w-2xl mx-auto lg:mx-0"
             >
-              We don't just consult—we architect success. From startup ideation to enterprise transformation, we deliver measurable results that drive sustainable growth and market leadership.
+              We don&apos;t just consult—we architect success. From startup ideation to enterprise transformation, we deliver measurable results that drive sustainable growth and market leadership.
             </motion.p>
 
             {/* CTA Buttons */}

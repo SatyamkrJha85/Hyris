@@ -1,7 +1,7 @@
 'use client'
 
 import { motion } from 'framer-motion'
-import { Star, Leaf, Crown, Sparkles } from 'lucide-react'
+import { Leaf, Crown, Sparkles } from 'lucide-react'
 
 export default function FeaturedGiftingSection() {
   const giftCategories = [
